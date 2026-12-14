@@ -1,12 +1,13 @@
 
 import streamlit as st
+import base64
 from html import escape
 from recommender import df, recommend, personalized_recommend
 
 # Page configuration
 st.set_page_config(
     page_title="VizPlay",
-    page_icon="▶️",
+    page_icon="logo.png",
     layout="wide"
 )
 
@@ -28,10 +29,15 @@ if "liked_videos" not in st.session_state:
     st.session_state.liked_videos = []
 
 # VizPlay branding
-st.markdown("""
-    <h1 class="brand-title">
-        <span>▶</span> VizPlay
-    </h1>
+with open("logo.png", "rb") as f:
+    logo = base64.b64encode(f.read()).decode()
+
+st.markdown(f"""
+    <div class="brand-header">
+        <img src="data:image/png;base64,{logo}">
+        <h1 class="brand-title">VizPlay</h1>
+    </div>
+
     <p class="brand-tagline">
         Discover. Watch. Personalize.
     </p>

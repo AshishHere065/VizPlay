@@ -99,3 +99,21 @@ h1, h2, h3 {
     object-fit: cover;
     border-radius: 10px;
 }
+
+.brand-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-header img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.brand-header h1 {
+    margin: 0;
+    padding: 0;
+}
