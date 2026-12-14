@@ -1,0 +1,101 @@
+/* Main application */
+.stApp {
+    background-color: #0f0f0f;
+    color: #ffffff;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background-color: #181818;
+}
+
+/* Video thumbnails */
+[data-testid="stImage"] img {
+    border-radius: 12px;
+}
+
+/* Buttons */
+.stButton > button {
+    background-color: #272727;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    transition: 0.2s;
+}
+
+/* Button hover effect */
+.stButton > button:hover {
+    background-color: #ff0033;
+    color: white;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #ffffff;
+}
+
+.brand-title {
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 0;
+    letter-spacing: -1.5px;
+}
+
+.brand-title span {
+    color: #FF0033;
+}
+
+.brand-tagline {
+    color: #AAAAAA;
+    font-size: 14px;
+    margin-top: 0;
+}
+
+/* Video card styling */
+[data-testid="stVerticalBlockBorderWrapper"] {
+    border-radius: 14px;
+}
+
+/* Consistent thumbnail dimensions */
+[data-testid="stImage"] img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Category text */
+[data-testid="stCaptionContainer"] {
+    color: #AAAAAA;
+}
+
+/* Main content spacing */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* Uniform video titles */
+.video-title {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 22px;
+    height: 44px;
+    overflow: hidden;
+
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+/* Uniform thumbnail size */
+[data-testid="stImage"] {
+    width: 100%;
+}
+
+[data-testid="stImage"] img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+}
